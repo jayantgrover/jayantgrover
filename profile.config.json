@@ -1,0 +1,250 @@
+{
+  "username": "jayantgrover",
+  "display_name": "Jayant Grover",
+  "role": "Software Developer  •  Application Engineer",
+  "initials": "JG",
+  "tagline": "Engineering resilient desktop applications, geospatial GIS solutions, and database-driven software.",
+  "status": "Focused on Desktop, GIS & Enterprise Architecture",
+  "focus_line": "PYTHON  •  PYQT6  •  QGIS  •  POSTGIS  •  .NET / C#  •  FLASK",
+  "about_summary": "Software Developer and Application Engineer focused on designing reliable desktop software, custom GIS plugins, spatial data platforms, and API-connected enterprise applications. I care about clean architecture, maintainable code, and database performance that holds up under real-world workloads.",
+  "focus_pillars": [
+    {
+      "code": "01",
+      "title": "Desktop & GIS Engineering",
+      "detail": "PyQt6 / PyQt applications and custom QGIS plugins built for real operational workflows."
+    },
+    {
+      "code": "02",
+      "title": "Spatial & Relational Databases",
+      "detail": "PostgreSQL / PostGIS schema design, complex SQL querying, indexing, and optimization."
+    },
+    {
+      "code": "03",
+      "title": "Enterprise Architecture & APIs",
+      "detail": ".NET / C# and Flask services with clean API integration and modular application design."
+    }
+  ],
+  "engineering_spec": {
+    "filename": "engineer_profile.json",
+    "entries": [
+      ["role", "Software Developer / Application Engineer"],
+      ["primary_stack", "Python, PyQt6, C# / .NET, Flask"],
+      ["geospatial", "QGIS Plugin Dev, PostgreSQL / PostGIS"],
+      ["focus", "Architecture, APIs & DB Optimization"],
+      ["approach", "Maintainable. Scalable. Real-world."]
+    ]
+  },
+  "badges": [
+    "Desktop Applications",
+    "GIS & QGIS Plugins",
+    "Database Engineering"
+  ],
+  "socials": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "linkedin.com/in/jayant-grover-6969631a3",
+      "url": "https://in.linkedin.com/in/jayant-grover-6969631a3",
+      "color": "#0ea5e9"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "jayantgrover20@gmail.com",
+      "url": "mailto:jayantgrover20@gmail.com",
+      "color": "#22d3ee"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "github.com/jayantgrover",
+      "url": "https://github.com/jayantgrover",
+      "color": "#818cf8"
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio",
+      "handle": "portfolio-qps3.onrender.com",
+      "url": "https://portfolio-qps3.onrender.com/",
+      "color": "#34d399"
+    }
+  ],
+  "tech_stack": [
+    {
+      "category": "Programming Languages",
+      "accent": "#818cf8",
+      "items": [
+        { "name": "Python", "color": "#3776ab" },
+        { "name": "C#", "color": "#a855f7" },
+        { "name": "SQL", "color": "#10b981" }
+      ]
+    },
+    {
+      "category": "Frameworks & UI",
+      "accent": "#22d3ee",
+      "items": [
+        { "name": "PyQt6 / PyQt", "color": "#41cd52" },
+        { "name": ".NET", "color": "#6366f1" },
+        { "name": "Flask", "color": "#cbd5e1" }
+      ]
+    },
+    {
+      "category": "Databases & Spatial",
+      "accent": "#34d399",
+      "items": [
+        { "name": "PostgreSQL", "color": "#60a5fa" },
+        { "name": "PostGIS", "color": "#2dd4bf" },
+        { "name": "DB Optimization", "color": "#34d399" }
+      ]
+    },
+    {
+      "category": "GIS & Development",
+      "accent": "#f59e0b",
+      "items": [
+        { "name": "QGIS Plugin Dev", "color": "#589632" },
+        { "name": "API Integration", "color": "#38bdf8" },
+        { "name": "Software Architecture", "color": "#f59e0b" },
+        { "name": "Git / GitHub", "color": "#f97316" }
+      ]
+    }
+  ],
+  "readme_badges": {
+    "languages": [
+      "https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=3776AB",
+      "https://img.shields.io/badge/C%23-161b22?style=for-the-badge&logo=dotnet&logoColor=A855F7",
+      "https://img.shields.io/badge/SQL-161b22?style=for-the-badge&logo=postgresql&logoColor=10B981"
+    ],
+    "frameworks": [
+      "https://img.shields.io/badge/PyQt6%20%2F%20PyQt-161b22?style=for-the-badge&logo=qt&logoColor=41CD52",
+      "https://img.shields.io/badge/.NET-161b22?style=for-the-badge&logo=dotnet&logoColor=6366F1",
+      "https://img.shields.io/badge/Flask-161b22?style=for-the-badge&logo=flask&logoColor=E2E8F0"
+    ],
+    "databases": [
+      "https://img.shields.io/badge/PostgreSQL-161b22?style=for-the-badge&logo=postgresql&logoColor=60A5FA",
+      "https://img.shields.io/badge/PostGIS-161b22?style=for-the-badge&logo=qgis&logoColor=2DD4BF",
+      "https://img.shields.io/badge/Database%20Optimization-161b22?style=for-the-badge&labelColor=161b22"
+    ],
+    "gis_tools": [
+      "https://img.shields.io/badge/QGIS%20Plugin%20Dev-161b22?style=for-the-badge&logo=qgis&logoColor=589632",
+      "https://img.shields.io/badge/GIS%20Application%20Dev-161b22?style=for-the-badge&logo=openstreetmap&logoColor=22D3EE"
+    ],
+    "dev_tools": [
+      "https://img.shields.io/badge/API%20Integration-161b22?style=for-the-badge&labelColor=161b22",
+      "https://img.shields.io/badge/Software%20Architecture-161b22?style=for-the-badge&logo=diagramsdotnet&logoColor=F59E0B",
+      "https://img.shields.io/badge/Desktop%20Apps-161b22?style=for-the-badge&labelColor=161b22",
+      "https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git&logoColor=F97316",
+      "https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=E2E8F0"
+    ]
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "slot_label": "GIS & QGIS PLUGIN",
+      "name": "[Project Name — QGIS Plugin]",
+      "description": "Replace with a concise summary of your QGIS plugin or geospatial workflow tool, problem solved, and key capabilities.",
+      "repo": "https://github.com/jayantgrover/YOUR_QGIS_PLUGIN_REPO",
+      "stack": ["Python", "PyQt6", "QGIS", "PostGIS"],
+      "primary_tech": "QGIS / Python",
+      "primary_color": "#589632",
+      "accent": "#34d399",
+      "status": "Template Slot"
+    },
+    {
+      "id": "project-2",
+      "slot_label": "DESKTOP APPLICATION",
+      "name": "[Project Name — Desktop App]",
+      "description": "Replace with a concise summary of your PyQt6 or .NET desktop application, architecture highlights, and user impact.",
+      "repo": "https://github.com/jayantgrover/YOUR_DESKTOP_APP_REPO",
+      "stack": ["Python", "PyQt6", "SQL", "Architecture"],
+      "primary_tech": "PyQt6 Desktop",
+      "primary_color": "#41cd52",
+      "accent": "#22d3ee",
+      "status": "Template Slot"
+    },
+    {
+      "id": "project-3",
+      "slot_label": "ENTERPRISE .NET / C#",
+      "name": "[Project Name — .NET Solution]",
+      "description": "Replace with a concise summary of your C# / .NET application, API integration layer, or enterprise module.",
+      "repo": "https://github.com/jayantgrover/YOUR_DOTNET_REPO",
+      "stack": ["C#", ".NET", "PostgreSQL", "REST API"],
+      "primary_tech": ".NET / C#",
+      "primary_color": "#a855f7",
+      "accent": "#818cf8",
+      "status": "Template Slot"
+    },
+    {
+      "id": "project-4",
+      "slot_label": "API & DATA PLATFORM",
+      "name": "[Project Name — Flask / PostGIS API]",
+      "description": "Replace with a concise summary of your Flask backend service, spatial SQL queries, or database optimization work.",
+      "repo": "https://github.com/jayantgrover/YOUR_FLASK_API_REPO",
+      "stack": ["Flask", "PostgreSQL", "PostGIS", "SQL"],
+      "primary_tech": "Flask / PostGIS",
+      "primary_color": "#3776ab",
+      "accent": "#0ea5e9",
+      "status": "Template Slot"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "bg_outer": "#0d1117",
+      "surface": "#0b1120",
+      "surface_card": "#111827",
+      "surface_alt": "#0f172a",
+      "chip_bg": "#182235",
+      "border": "#263248",
+      "border_soft": "#1e293b",
+      "text_primary": "#f8fafc",
+      "text_secondary": "#94a3b8",
+      "text_muted": "#64748b",
+      "grid_line": "#1e293b",
+      "contour": "#22d3ee",
+      "accent_1": "#818cf8",
+      "accent_2": "#22d3ee",
+      "accent_3": "#34d399",
+      "glow_1": "#4f46e5",
+      "glow_2": "#06b6d4",
+      "glow_3": "#10b981",
+      "code_key": "#7dd3fc",
+      "code_str": "#86efac",
+      "code_punct": "#64748b",
+      "status_bg": "#0b2920",
+      "status_border": "#134e3a",
+      "status_text": "#6ee7b7"
+    },
+    "light": {
+      "bg_outer": "#ffffff",
+      "surface": "#f8fafc",
+      "surface_card": "#ffffff",
+      "surface_alt": "#f1f5f9",
+      "chip_bg": "#eef2f6",
+      "border": "#cbd5e1",
+      "border_soft": "#e2e8f0",
+      "text_primary": "#0f172a",
+      "text_secondary": "#475569",
+      "text_muted": "#64748b",
+      "grid_line": "#e2e8f0",
+      "contour": "#0284c7",
+      "accent_1": "#4f46e5",
+      "accent_2": "#0284c7",
+      "accent_3": "#059669",
+      "glow_1": "#6366f1",
+      "glow_2": "#0ea5e9",
+      "glow_3": "#10b981",
+      "code_key": "#0369a1",
+      "code_str": "#047857",
+      "code_punct": "#94a3b8",
+      "status_bg": "#ecfdf5",
+      "status_border": "#a7f3d0",
+      "status_text": "#047857"
+    }
+  },
+  "features": {
+    "show_projects": false,
+    "show_trophies": true,
+    "show_activity_graph": true,
+    "show_snake_workflow_note": true,
+    "footer_text": "Software Developer  •  Application Engineer  •  GIS & Enterprise Systems"
+  }
+}

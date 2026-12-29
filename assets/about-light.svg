@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="232" viewBox="0 0 920 232" fill="none" role="img">
+  <title>Core Engineering Focus</title>
+  <defs>
+    <linearGradient id="ab-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+
+  <rect x="0.75" y="0.75" width="918.5" height="230.5" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="24" y="25" class="mono" font-size="10.2" font-weight="600" letter-spacing="1.2" fill="#4f46e5">// CORE ENGINEERING FOCUS</text>
+  <line x1="24" y1="32" x2="428" y2="32" stroke="#e2e8f0" stroke-width="1" />
+
+  <g>
+    <rect x="24" y="42" width="26" height="22" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1" />
+    <text x="37" y="57" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284c7">01</text>
+    <text x="58" y="57" class="sans" font-size="13.5" font-weight="700" fill="#0f172a">Desktop &amp; GIS Engineering</text>
+    <text x="58" y="72" class="sans" font-size="12" fill="#475569">PyQt6 / PyQt applications and custom QGIS plugins</text><text x="58" y="88" class="sans" font-size="12" fill="#475569">built for real operational workflows.</text>
+  </g>
+  <g>
+    <rect x="24" y="102" width="26" height="22" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1" />
+    <text x="37" y="117" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284c7">02</text>
+    <text x="58" y="117" class="sans" font-size="13.5" font-weight="700" fill="#0f172a">Spatial &amp; Relational Databases</text>
+    <text x="58" y="132" class="sans" font-size="12" fill="#475569">PostgreSQL / PostGIS schema design, complex SQL</text><text x="58" y="148" class="sans" font-size="12" fill="#475569">querying, indexing, and optimization.</text>
+  </g>
+  <g>
+    <rect x="24" y="162" width="26" height="22" rx="6" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1" />
+    <text x="37" y="177" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#0284c7">03</text>
+    <text x="58" y="177" class="sans" font-size="13.5" font-weight="700" fill="#0f172a">Enterprise Architecture &amp; APIs</text>
+    <text x="58" y="192" class="sans" font-size="12" fill="#475569">.NET / C# and Flask services with clean API</text><text x="58" y="208" class="sans" font-size="12" fill="#475569">integration and modular application design.</text>
+  </g>
+
+  <!-- Faux Editor Card -->
+  <rect x="444" y="18" width="454" height="196" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" />
+  <rect x="444" y="18" width="454" height="32" rx="12" fill="#eef2f6" />
+  <rect x="444" y="38" width="454" height="12" fill="#eef2f6" />
+  <line x1="444" y1="50" x2="898" y2="50" stroke="#e2e8f0" stroke-width="1" />
+  <circle cx="464" cy="34" r="4.5" fill="#ef4444" fill-opacity="0.85" />
+  <circle cx="479" cy="34" r="4.5" fill="#f59e0b" fill-opacity="0.85" />
+  <circle cx="494" cy="34" r="4.5" fill="#10b981" fill-opacity="0.85" />
+  <text x="671" y="38" text-anchor="middle" class="mono" font-size="11" fill="#475569">engineer_profile.json</text>
+
+  <text x="458" y="64" class="mono" font-size="10.4" fill="#94a3b8">{</text>
+  <text x="468" y="84" class="mono" font-size="10.4"><tspan fill="#0369a1">"role"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Software Developer / Application Engineer"</tspan><tspan fill="#94a3b8">,</tspan></text>
+  <text x="468" y="106" class="mono" font-size="10.4"><tspan fill="#0369a1">"primary_stack"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Python, PyQt6, C# / .NET, Flask"</tspan><tspan fill="#94a3b8">,</tspan></text>
+  <text x="468" y="128" class="mono" font-size="10.4"><tspan fill="#0369a1">"geospatial"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"QGIS Plugin Dev, PostgreSQL / PostGIS"</tspan><tspan fill="#94a3b8">,</tspan></text>
+  <text x="468" y="150" class="mono" font-size="10.4"><tspan fill="#0369a1">"focus"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Architecture, APIs &amp; DB Optimization"</tspan><tspan fill="#94a3b8">,</tspan></text>
+  <text x="468" y="172" class="mono" font-size="10.4"><tspan fill="#0369a1">"approach"</tspan><tspan fill="#94a3b8">: </tspan><tspan fill="#047857">"Maintainable. Scalable. Real-world."</tspan><tspan fill="#94a3b8"></tspan></text>
+  <text x="458" y="194" class="mono" font-size="10.4" fill="#94a3b8">}</text>
+  <rect x="444" y="18" width="120" height="2" rx="1" fill="url(#ab-bar-light)" />
+
+</svg>

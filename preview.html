@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayant Grover — GitHub Profile Preview</title>
+  <style>
+    :root[data-theme="dark"] {
+      --bg: #010409;
+      --paper: #0d1117;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --btn: #21262d;
+      --btn-hover: #30363d;
+      --accent: #22d3ee;
+    }
+    :root[data-theme="light"] {
+      --bg: #f6f8fa;
+      --paper: #ffffff;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #656d76;
+      --btn: #f6f8fa;
+      --btn-hover: #eaeef2;
+      --accent: #0284c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .topbar {
+      max-width: 960px;
+      margin: 0 auto 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .topbar code {
+      color: var(--accent);
+      background: var(--paper);
+      padding: 3px 8px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--btn);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    button:hover { background: var(--btn-hover); }
+    .frame {
+      max-width: 960px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    .frame img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 26px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { line-height: 1.65; color: var(--text); }
+    ul { line-height: 1.75; padding-left: 22px; }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 18px 0 22px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    @media (max-width: 720px) {
+      .frame { padding: 18px; }
+      .projects { grid-template-columns: 1fr; }
+    }
+    .divider { margin: 22px 0; }
+    .note {
+      font-size: 13px;
+      color: var(--muted);
+      border-left: 3px solid var(--accent);
+      padding: 8px 14px;
+      margin: 14px 0 18px;
+      background: rgba(34, 211, 238, 0.05);
+      border-radius: 0 6px 6px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>Local Preview &middot; Edit <code>profile.config.json</code> &amp; run <code>python scripts/generate.py</code></span>
+    <button id="toggle" type="button">Switch to Light Mode</button>
+  </div>
+  <main class="frame">
+    <img data-dark="./assets/hero-dark.svg" data-light="./assets/hero-light.svg" src="./assets/hero-dark.svg" alt="Hero Banner" />
+
+    <div class="socials">
+      <a href="https://in.linkedin.com/in/jayant-grover-6969631a3" target="_blank" rel="noreferrer"><img data-dark="./assets/social-linkedin-dark.svg" data-light="./assets/social-linkedin-light.svg" src="./assets/social-linkedin-dark.svg" alt="LinkedIn" /></a>
+<a href="mailto:jayantgrover20@gmail.com" target="_blank" rel="noreferrer"><img data-dark="./assets/social-email-dark.svg" data-light="./assets/social-email-light.svg" src="./assets/social-email-dark.svg" alt="Email" /></a>
+<a href="https://github.com/jayantgrover" target="_blank" rel="noreferrer"><img data-dark="./assets/social-github-dark.svg" data-light="./assets/social-github-light.svg" src="./assets/social-github-dark.svg" alt="GitHub" /></a>
+<a href="https://portfolio-qps3.onrender.com/" target="_blank" rel="noreferrer"><img data-dark="./assets/social-portfolio-dark.svg" data-light="./assets/social-portfolio-light.svg" src="./assets/social-portfolio-dark.svg" alt="Portfolio" /></a>
+    </div>
+
+    <div class="divider">
+      <img data-dark="./assets/divider-dark.svg" data-light="./assets/divider-light.svg" src="./assets/divider-dark.svg" alt="Divider" />
+    </div>
+
+    <h2>About Me</h2>
+    <p>Software Developer and Application Engineer focused on designing reliable desktop software, custom GIS plugins, spatial data platforms, and API-connected enterprise applications. I care about clean architecture, maintainable code, and database performance that holds up under real-world workloads.</p>
+    <ul>
+      <li><strong>Desktop &amp; GIS Engineering</strong> &mdash; Designing responsive PyQt6 / PyQt applications and custom QGIS plugins tailored to real operational workflows.</li>
+      <li><strong>Database &amp; Spatial Data Systems</strong> &mdash; Building PostgreSQL / PostGIS schemas, writing optimized SQL, and tuning queries for reliability and scale.</li>
+      <li><strong>Application Architecture &amp; Integration</strong> &mdash; Developing .NET / C# and Flask applications with clean API integration and maintainable software architecture.</li>
+    </ul>
+    <img data-dark="./assets/about-dark.svg" data-light="./assets/about-light.svg" src="./assets/about-dark.svg" alt="About Card" />
+
+    <div class="divider">
+      <img data-dark="./assets/divider-dark.svg" data-light="./assets/divider-light.svg" src="./assets/divider-dark.svg" alt="Divider" />
+    </div>
+
+    <h2>Technical Stack</h2>
+    <img data-dark="./assets/tech-stack-dark.svg" data-light="./assets/tech-stack-light.svg" src="./assets/tech-stack-dark.svg" alt="Tech Stack Matrix" />
+
+    <div class="divider">
+      <img data-dark="./assets/divider-dark.svg" data-light="./assets/divider-light.svg" src="./assets/divider-dark.svg" alt="Divider" />
+    </div>
+
+    <!-- Featured Projects (hidden — set "show_projects": true in profile.config.json and re-run generate.py to show)
+    <h2>Featured Projects</h2>
+    <div class="note">
+      Template slots &mdash; update project names, descriptions, and repository URLs in <code>profile.config.json</code>. No fake stats or invented repositories are included.
+    </div>
+    <div class="projects">
+      <a class="proj" href="https://github.com/jayantgrover/YOUR_QGIS_PLUGIN_REPO" target="_blank" rel="noreferrer"><img data-dark="./assets/project-1-dark.svg" data-light="./assets/project-1-light.svg" src="./assets/project-1-dark.svg" alt="[Project Name — QGIS Plugin]" /></a>
+<a class="proj" href="https://github.com/jayantgrover/YOUR_DESKTOP_APP_REPO" target="_blank" rel="noreferrer"><img data-dark="./assets/project-2-dark.svg" data-light="./assets/project-2-light.svg" src="./assets/project-2-dark.svg" alt="[Project Name — Desktop App]" /></a>
+<a class="proj" href="https://github.com/jayantgrover/YOUR_DOTNET_REPO" target="_blank" rel="noreferrer"><img data-dark="./assets/project-3-dark.svg" data-light="./assets/project-3-light.svg" src="./assets/project-3-dark.svg" alt="[Project Name — .NET Solution]" /></a>
+<a class="proj" href="https://github.com/jayantgrover/YOUR_FLASK_API_REPO" target="_blank" rel="noreferrer"><img data-dark="./assets/project-4-dark.svg" data-light="./assets/project-4-light.svg" src="./assets/project-4-dark.svg" alt="[Project Name — Flask / PostGIS API]" /></a>
+    </div>
+
+    <div class="divider">
+      <img data-dark="./assets/divider-dark.svg" data-light="./assets/divider-light.svg" src="./assets/divider-dark.svg" alt="Divider" />
+    </div>
+    -->
+
+    <h2>GitHub Statistics &amp; Activity</h2>
+    <div class="note">
+      In <code>README.md</code>, live stats, top languages, streak, activity graph, and trophies automatically pull from GitHub for <code>jayantgrover</code>.
+    </div>
+
+    <div class="divider">
+      <img data-dark="./assets/divider-dark.svg" data-light="./assets/divider-light.svg" src="./assets/divider-dark.svg" alt="Divider" />
+    </div>
+
+    <img data-dark="./assets/footer-dark.svg" data-light="./assets/footer-light.svg" src="./assets/footer-dark.svg" alt="Footer" />
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const btn = document.getElementById("toggle");
+    btn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      btn.textContent = next === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode";
+      document.querySelectorAll("img[data-dark]").forEach((img) => {
+        img.src = img.getAttribute(next === "dark" ? "data-dark" : "data-light");
+      });
+    });
+  </script>
+</body>
+</html>
